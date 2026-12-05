@@ -58,7 +58,7 @@
     "inquirer": "^8.2.7"
   },
   "overrides": {
-    "cross-spawn": "^6.0.6"
+    "cross-spawn": "^6.0.10"
   },
   "devDependencies": {
     "@heroku-cli/test-utils": "^1.0.1",
