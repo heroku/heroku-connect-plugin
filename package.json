@@ -60,13 +60,18 @@
   "overrides": {
     "cross-spawn": "^6.0.10",
     "@oclif/core": {
-      "minimatch": "^11.0.10"
+      "minimatch": "^11.0.10",
+      "filelist": {
+        "minimatch": "^5.0.1"
+      }
     },
     "@typescript-eslint/typescript-estree": {
       "minimatch": "^11.0.10"
     },
     "eslint-plugin-vitest": {
-      "minimatch": "^11.0.10"
+      "@typescript-eslint/typescript-estree": {
+        "minimatch": "^11.0.10"
+      }
     }
   },
   "devDependencies": {
