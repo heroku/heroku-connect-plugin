@@ -58,7 +58,16 @@
     "inquirer": "^8.2.7"
   },
   "overrides": {
-    "cross-spawn": "^6.0.10"
+    "cross-spawn": "^6.0.10",
+    "@oclif/core": {
+      "minimatch": "^11.0.10"
+    },
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "^11.0.10"
+    },
+    "eslint-plugin-vitest": {
+      "minimatch": "^11.0.10"
+    }
   },
   "devDependencies": {
     "@heroku-cli/test-utils": "^1.0.1",
