@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.13.10](https://github.com/heroku/heroku-connect-plugin/compare/heroku-connect-plugin-v0.13.9...heroku-connect-plugin-v0.13.10) (2026-12-10)
+
+
+### Dependencies
+
+* bump cross-spawn from 6.0.6 to 6.0.10 ([#364](https://github.com/heroku/heroku-connect-plugin/issues/364)) ([57dc928](https://github.com/heroku/heroku-connect-plugin/commit/57dc928056a6cdb0fe7cd4a3197e901025b17501))
+* bump glob and rimraf ([#366](https://github.com/heroku/heroku-connect-plugin/issues/366)) ([4c8043e](https://github.com/heroku/heroku-connect-plugin/commit/4c8043e644e39d198ff1a0d02a8db1e911c79a4c))
+* bump ws from 8.21.1 to 8.23.1 ([#367](https://github.com/heroku/heroku-connect-plugin/issues/367)) ([3ddc7b8](https://github.com/heroku/heroku-connect-plugin/commit/3ddc7b822aa20e9c0ef84190bf70539d5b19b101))
+* override minimatch and glob to patched majors (security) ([#370](https://github.com/heroku/heroku-connect-plugin/issues/370)) ([ea0805a](https://github.com/heroku/heroku-connect-plugin/commit/ea0805ad2efe01e19c7c643ade8c5822a14c06c1))
+
 ## [0.13.9](https://github.com/heroku/heroku-connect-plugin/compare/heroku-connect-plugin-v0.13.8...heroku-connect-plugin-v0.13.9) (2026-11-20)
 
 
